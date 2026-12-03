@@ -1,4 +1,4 @@
-# 🩸 Guia Completo do Jogador & Ficha Interativa — Vampiro: A Máscara (5ª Edição / V5)
+# [🩸 Guia Completo do Jogador & Ficha Interativa — Vampiro: A Máscara (5ª Edição / V5)](https://guiadojogadorvampiro.vercel.app/)
 
 Aplicação web completa construída com **Vue 3 + Vite**, com visual gótico-punk, painéis translúcidos estilo glassmorphism escuro, **Ficha Interativa V5** e **Guia Completo das 12 Disciplinas e 13 Clãs**.
 
